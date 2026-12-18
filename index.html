@@ -309,8 +309,8 @@
 <section class="section section--navy" id="screens">
   <div class="wrap">
     <p class="section__kicker">Прототип</p>
-    <h2>Семь экранов</h2>
-    <p class="section__intro">Нарисовал их в цветах клуба. Это быстрые наброски, чтобы показать идею, рабочего приложения пока нет. Если начнём работать вместе, продумаю дизайн целиком и отточу каждую деталь.</p>
+    <h2>Восемь экранов</h2>
+    <p class="section__intro">Нарисовал их в цветах клуба. Это <strong class="accent">быстрые наброски</strong>, чтобы показать идею, рабочего приложения пока нет. Если начнём работать вместе, продумаю дизайн целиком и отточу каждую деталь.</p>
 
     <div class="screens">
 
@@ -470,29 +470,25 @@
       <div class="screen">
         <div class="phone">
           <div class="phone__island"></div>
-          <div class="phone__screen phone__screen--trip">
-            <div class="status status--light"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+          <div class="phone__screen">
+            <div class="status"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
             <span class="concept-badge">Концепт</span>
             <div class="app">
-              <div class="ptrip-hero">
-                <p class="ptrip-hero__title">Казбек</p>
-                <span class="ptrip-hero__pill">С юга (Грузия)</span>
+              <div class="app__head">
+                <div>
+                  <p class="app__title">Моя поездка</p>
+                  <p class="app__sub">Казбек, юг · 28 июня – 5 июля</p>
+                </div>
               </div>
-              <div class="pinfo"><span>8 дней</span><span>Сложность 3 из 5</span></div>
-              <div class="pdays">
+              <div class="pdays ptoday">
                 <div class="pday pday--today">
-                  <div class="pday__head"><h5>День <b>5</b> · 3 июля</h5></div>
+                  <div class="pday__head"><h5>День <b>5</b> · сегодня</h5><span class="ptag">3 июля</span></div>
                   <p class="pday__sub">Переход в штурмовой лагерь, 3800 м</p>
                   <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>2–3 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>2 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑150 м</span></p>
                 </div>
-                <div class="pday pday--summit">
-                  <div class="pday__head"><h5>День <b>6</b> · 4 июля</h5><span class="ptag ptag--orange">Штурм · выход 04:00</span></div>
-                  <p class="pday__sub">Штурм вершины, спуск в лагерь</p>
-                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>6–8 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>16 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑1250 м</span></p>
-                  <span class="pchip">Прогноз Meteoblue на вершину</span>
-                </div>
               </div>
               <ul class="plist">
+                <li><span class="plist__ic plist__ic--plan"><svg aria-hidden="true"><use href="#i-trips"/></svg></span>План маршрута<b>8 дней</b><svg class="plist__chev" aria-hidden="true"><use href="#i-chevron"/></svg></li>
                 <li><span class="plist__ic plist__ic--check"><svg aria-hidden="true"><use href="#i-checklist"/></svg></span>Чек-лист сборов<b>8 из 10</b><svg class="plist__chev" aria-hidden="true"><use href="#i-chevron"/></svg></li>
               </ul>
               <ul class="plist">
@@ -516,9 +512,61 @@
         </div>
         <div class="screen__caption">
           <h3>Моя поездка</h3>
-          <p>Программа по дням, как в вашей программе тура, чек-лист, чаты группы и гиды.</p>
+          <p>Сегодняшний день, план маршрута, чек-лист, чаты группы и гиды.</p>
         </div>
       </div>
+
+      <!-- d1) Route plan by days, in the manner of the club's program PDF -->
+      <div class="screen">
+        <div class="phone">
+          <div class="phone__island"></div>
+          <div class="phone__screen phone__screen--trip">
+            <div class="status status--light"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+            <span class="concept-badge">Концепт</span>
+            <div class="app">
+              <div class="ptrip-hero">
+                <p class="ptrip-hero__title">Казбек</p>
+                <span class="ptrip-hero__pill">С юга (Грузия)</span>
+              </div>
+              <div class="pinfo"><span>8 дней</span><span>Сложность 3 из 5</span></div>
+              <div class="pdays">
+                <div class="pday">
+                  <div class="pday__head"><h5>День <b>3</b> · 1 июля</h5><span class="ptag">Акклиматизация</span></div>
+                  <p class="pday__sub">Подъём на Метеостанцию, 3670 м</p>
+                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>3–4 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>4 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑600 м</span></p>
+                </div>
+                <div class="pday">
+                  <div class="pday__head"><h5>День <b>4</b> · 2 июля</h5><span class="ptag">Акклиматизация</span></div>
+                  <p class="pday__sub">Выход на 4200 м, занятия на снегу и льду</p>
+                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>5–6 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>3,5 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑500 м</span></p>
+                </div>
+                <div class="pday pday--today">
+                  <div class="pday__head"><h5>День <b>5</b> · 3 июля</h5></div>
+                  <p class="pday__sub">Переход в штурмовой лагерь, 3800 м</p>
+                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>2–3 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>2 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑150 м</span></p>
+                </div>
+                <div class="pday pday--summit">
+                  <div class="pday__head"><h5>День <b>6</b> · 4 июля</h5><span class="ptag ptag--orange">Штурм · выход 04:00</span></div>
+                  <p class="pday__sub">Штурм вершины, спуск в лагерь</p>
+                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>6–8 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>16 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑1250 м</span></p>
+                  <span class="pchip">Прогноз Meteoblue на вершину</span>
+                </div>
+              </div>
+            </div>
+            <div class="tabbar">
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-home"/></svg>Главная</span>
+              <span class="on"><svg class="tab-icon" aria-hidden="true"><use href="#i-trips"/></svg>Поездки</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-medal"/></svg>Медали</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-profile"/></svg>Профиль</span>
+            </div>
+          </div>
+        </div>
+        <div class="screen__caption">
+          <h3>План маршрута</h3>
+          <p>Программа по дням, как в вашей программе тура.</p>
+        </div>
+      </div>
+
 
       <!-- d2) Gear checklist, grouped like the club's gear list PDF -->
       <div class="screen">
