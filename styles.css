@@ -557,3 +557,9 @@ img { height: auto; }
 @keyframes logoShade { 0% { filter: brightness(1); } 9% { filter: brightness(.72); } 17% { filter: brightness(.6); } 26% { filter: brightness(.78); } 34%,100% { filter: brightness(1) drop-shadow(0 0 10px rgba(255,255,255,.25)); } }
 @media (prefers-reduced-motion: reduce) { .spinlogo__coin, .spinlogo__face { animation: none; } }
 @media (max-width: 600px) { .spinlogo { width: 44px; height: 64px; margin-bottom: 14px; } }
+
+/* Navy fill above the sticky bar: in-app browsers (Telegram) pin it below their own controls,
+   and page content used to show through the gap above it */
+.topbar::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 100vh; background: #1b283a; pointer-events: none; }
+/* The title is gone, so the «Концепт» tag must stay visible on phones */
+@media (max-width: 600px) { .topbar .tag { display: inline-flex; } }
