@@ -108,14 +108,22 @@
   <symbol id="i-watch" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <rect x="6" y="6" width="12" height="12" rx="3.5"/><path d="M9 6l.6-3h4.8L15 6M9 18l.6 3h4.8L15 18M12 9.5V12l1.6 1.2"/>
   </g></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="m12 3.5 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8Z"/>
+  <symbol id="i-bell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15Z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/><path d="M12 3v2"/>
   </g></symbol>
+  <symbol id="i-checklist" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4.5" y="3.5" width="15" height="17" rx="2.5"/><path d="m8 8.6 1.3 1.3 2.4-2.4M8 14.6l1.3 1.3 2.4-2.4M14 9h2.5M14 15h2.5"/>
+  </g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 8.5V5a1.5 1.5 0 0 0-1.5-1.5h-9A1.5 1.5 0 0 0 3 5v6a1.5 1.5 0 0 0 1.5 1.5H5.5v3l3-3H10"/>
+    <path d="M10 10.5A1.5 1.5 0 0 1 11.5 9h8a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 1-1.5 1.5h-.5v3l-3-3h-4.5A1.5 1.5 0 0 1 10 16Z"/>
+  </g></symbol>
+  <symbol id="i-guide" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9.5" cy="7.5" r="3.5"/><path d="M3 20a6.5 6.5 0 0 1 10.6-5"/><path d="m13 20.5 3.8-6.5 3.7 6.5Z"/><path d="m15.4 16.4 1.4 1 1.3-1"/>
+  </g></symbol>
+  <symbol id="i-chevron" viewBox="0 0 16 16"><path d="m6 3.5 4.5 4.5L6 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1.5 1.5 0 0 1 0 2.1l-6.6 6.6a1.5 1.5 0 0 1-2.1 0Z"/><path d="m9.5 15.5 5-5"/><circle cx="9.7" cy="10.7" r=".9"/><circle cx="14.3" cy="15.3" r=".9"/>
-  </g></symbol>
-  <symbol id="i-boot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6 3h6v7.5l5.6 2.4A3 3 0 0 1 19.5 15.6V18H4.5V5A2 2 0 0 1 6 3Z"/><path d="M4.5 18v2.5h15V18M12 7H9.5M12 10H9.5"/>
   </g></symbol>
   <!-- Trip screen stat icons, 16x16 line set -->
   <symbol id="i-clock" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -301,7 +309,7 @@
 <section class="section section--navy" id="screens">
   <div class="wrap">
     <p class="section__kicker">Прототип</p>
-    <h2>Шесть экранов</h2>
+    <h2>Семь экранов</h2>
     <p class="section__intro">Нарисовал их в цветах клуба. Это быстрые наброски, чтобы показать идею, рабочего приложения пока нет. Если начнём работать вместе, продумаю дизайн целиком и отточу каждую деталь.</p>
 
     <div class="screens">
@@ -351,9 +359,17 @@
       <div class="screen">
         <div class="phone">
           <div class="phone__island"></div>
-          <div class="phone__screen">
+          <div class="phone__screen phone__screen--push">
             <div class="status"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
             <span class="concept-badge">Концепт</span>
+            <div class="push" role="img" aria-label="Push-уведомление: старт продаж сезона 2027">
+              <span class="push__icon"><img src="img/club-logo.svg" alt="" width="68" height="100"></span>
+              <div class="push__body">
+                <p class="push__meta"><b>Страна Ветров</b><span>сейчас</span></p>
+                <p class="push__title">Старт продаж сезона 2027</p>
+                <p class="push__text">Первые 5 мест в каждой группе по промо-цене</p>
+              </div>
+            </div>
             <div class="app">
               <div class="app__head">
                 <div class="row">
@@ -365,8 +381,8 @@
                 </div>
               </div>
               <div class="tile tile--orange">
-                <h4>Старт продаж сезона 2027</h4>
-                <small>Первые 5 мест в группе по промо-цене · аванс 10 000 ₽</small>
+                <h4>Сезон 2027: все даты уже на сайте</h4>
+                <small>Аванс 10 000 ₽ и рассрочка без %</small>
               </div>
               <div class="photo-tile">
                 <h4>Эльбрус «Стандарт»</h4>
@@ -395,7 +411,7 @@
         </div>
         <div class="screen__caption">
           <h3>Главная</h3>
-          <p>Старт продаж, туры со скидкой, подкаст и гайд.</p>
+          <p>Push о старте продаж, туры со скидкой, подкаст и гайд.</p>
         </div>
       </div>
 
@@ -465,11 +481,6 @@
               <div class="pinfo"><span>8 дней</span><span>Сложность 3 из 5</span></div>
               <div class="pdays">
                 <div class="pday pday--today">
-                  <div class="pday__head"><h5>День <b>3</b> · 1 июля</h5><span class="ptag">Акклиматизация</span></div>
-                  <p class="pday__sub">Подъём на Метеостанцию, 3670 м</p>
-                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>3–4 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>4 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑600 м</span></p>
-                </div>
-                <div class="pday">
                   <div class="pday__head"><h5>День <b>4</b> · 2 июля</h5><span class="ptag">Акклиматизация</span></div>
                   <p class="pday__sub">Выход на 4200 м, занятия на снегу и льду</p>
                   <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>5–6 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>3,5 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑500 м</span></p>
@@ -486,10 +497,21 @@
                   <span class="pchip">Прогноз Meteoblue на вершину</span>
                 </div>
               </div>
+              <div class="pchat">
+                <div class="pchat__top">
+                  <b><svg aria-hidden="true"><use href="#i-chat"/></svg>Чат группы</b>
+                  <span class="pchat__links"><span>Telegram</span><span>WhatsApp</span><span>MAX</span></span>
+                </div>
+                <div class="pchat__guides">
+                  <span class="pchat__avatars" aria-hidden="true"><i>МК</i><i>АТ</i></span>
+                  <small>Гиды: Максим К., Алексей Т.</small>
+                  <svg class="pchat__chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+                </div>
+              </div>
               <div class="prent">
+                <div class="pcheck"><h5>Чек-лист сборов</h5><b>8 из 10</b><svg class="pchat__chevron" aria-hidden="true"><use href="#i-chevron"/></svg></div>
                 <h5>Мой прокат</h5>
                 <p class="prent__items"><span>✓ Ботинки Zamberlan, 43</span><span>✓ Кошки</span><span>✓ Ледоруб</span></p>
-                <small>Сдать в офисе в Пятигорске</small>
               </div>
             </div>
             <div class="tabbar">
@@ -502,7 +524,59 @@
         </div>
         <div class="screen__caption">
           <h3>Моя поездка</h3>
-          <p>Программа по дням, как в PDF клуба, и мой прокат.</p>
+          <p>Программа по дням, как в вашей программе тура, чат группы и мой прокат.</p>
+        </div>
+      </div>
+
+      <!-- d2) Gear checklist, grouped like the club's gear list PDF -->
+      <div class="screen">
+        <div class="phone">
+          <div class="phone__island"></div>
+          <div class="phone__screen">
+            <div class="status"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+            <span class="concept-badge">Концепт</span>
+            <div class="app">
+              <div class="app__head">
+                <div>
+                  <p class="app__title">Чек-лист сборов</p>
+                  <p class="app__sub">Казбек, юг · 8 из 10</p>
+                </div>
+              </div>
+              <div class="bar gear-bar"><i style="width:80%"></i></div>
+              <div class="gear">
+                <p class="app__label">Снаряжение</p>
+                <ul>
+                  <li class="done"><i></i>Ботинки<span class="gear__rent">прокат</span></li>
+                  <li class="done"><i></i>Кошки<span class="gear__rent">прокат</span></li>
+                  <li class="done"><i></i>Ледоруб<span class="gear__rent">прокат</span></li>
+                  <li class="done"><i></i>Рюкзак 60–70 л</li>
+                  <li><i></i>Спальник</li>
+                  <li class="done"><i></i>Налобный фонарь</li>
+                </ul>
+              </div>
+              <div class="gear">
+                <p class="app__label">Одежда</p>
+                <ul>
+                  <li class="done"><i></i>Пуховка</li>
+                  <li class="done"><i></i>Мембранная куртка</li>
+                  <li class="done"><i></i>Термобельё</li>
+                  <li><i></i>Перчатки и варежки</li>
+                </ul>
+              </div>
+              <p class="gear__legend"><span class="gear__rent">прокат</span>можно взять у клуба</p>
+              <span class="gear__cta">Арендовать недостающее<svg aria-hidden="true"><use href="#i-chevron"/></svg></span>
+            </div>
+            <div class="tabbar">
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-home"/></svg>Главная</span>
+              <span class="on"><svg class="tab-icon" aria-hidden="true"><use href="#i-trips"/></svg>Поездки</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-medal"/></svg>Медали</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-profile"/></svg>Профиль</span>
+            </div>
+          </div>
+        </div>
+        <div class="screen__caption">
+          <h3>Чек-лист сборов</h3>
+          <p>Список снаряжения клуба под маршрут, с отметкой проката.</p>
         </div>
       </div>
 
@@ -626,14 +700,22 @@
     <p class="section__kicker">Идеи</p>
     <h2>Какие удобные фичи можно сделать</h2>
     <ul class="later">
+      <li class="later__featured">
+        <svg class="later__icon" aria-hidden="true"><use href="#i-bell"/></svg>
+        <div>
+          <h3>Push-уведомления</h3>
+          <p>Старт продаж, набор группы, изменения в программе и погода перед восхождением. Важное приходит само, не надо проверять чаты и сайт.</p>
+        </div>
+      </li>
       <li><svg class="later__icon" aria-hidden="true"><use href="#i-map"/></svg>Программа по дням без интернета</li>
-      <li><svg class="later__icon" aria-hidden="true"><use href="#i-watch"/></svg>Apple Watch и Live Activity в день восхождения</li>
-      <li><svg class="later__icon" aria-hidden="true"><use href="#i-star"/></svg>Отзыв сразу после спуска</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-checklist"/></svg>Чек-лист сборов под маршрут: что взять и что арендовать</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-chat"/></svg>Чат группы в один тап: Telegram, WhatsApp или MAX</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-guide"/></svg>Профили гидов: опыт, восхождения и аттестация</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-weather"/></svg>Прогноз погоды на маршруте от Meteoblue</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-telegram"/></svg>Избранные новости из Telegram-канала клуба</li>
       <li><svg class="later__icon" aria-hidden="true"><use href="#i-tag"/></svg>Скидки и промокоды партнёров в одном месте</li>
       <li><svg class="later__icon" aria-hidden="true"><use href="#i-camera"/></svg>Фото группы от гида</li>
-      <li><svg class="later__icon" aria-hidden="true"><use href="#i-weather"/></svg>Прогноз погоды на маршруте от Meteoblue</li>
-      <li><svg class="later__icon" aria-hidden="true"><use href="#i-boot"/></svg>Прокат: что взял и когда сдать</li>
-      <li><svg class="later__icon" aria-hidden="true"><use href="#i-telegram"/></svg>Избранные новости из Telegram-канала клуба</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-watch"/></svg>Apple Watch и Live Activity в день восхождения</li>
     </ul>
   </div>
 </section>
@@ -700,6 +782,7 @@
       <p>Смотрю ваш ютуб и слежу, куда движется клуб. В это мне интересно вложить своё время.</p>
       <p>Формат обсудим лично. Бартер тоже будет интересно 🙂</p>
       <p>Начать можно с концепта.</p>
+      <p>Android-версию тоже можно сделать, это обсудим отдельно.</p>
       <a class="btn" href="https://t.me/mikhailov_al" target="_blank" rel="noopener"><svg class="tg-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.6 18.7 19.86c-.24 1.08-.88 1.35-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.49.49-1 .49l.36-5.03 9.15-8.27c.4-.36-.09-.55-.62-.2L6.17 13.46 1.3 11.94c-1.06-.33-1.08-1.06.22-1.57L20.55 3.03c.88-.33 1.65.2 1.39 1.57z"/></svg>Написать в Telegram</a>
     </div>
   </div>
