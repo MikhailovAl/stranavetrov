@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Концепт приложения для «Страны Ветров» · Алексей Михайлов</title>
+  <meta name="description" content="Концепт мобильного приложения для горного клуба «Страна Ветров». Не официальный сайт клуба.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="googlebot" content="noindex, nofollow">
+  <meta name="yandex" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Алексей Михайлов">
+  <meta property="og:title" content="Страна Ветров в кармане · концепт приложения">
+  <meta property="og:description" content="Медаль Казбека в телефоне, поездки, программа по дням. Концепт мобильного приложения от Алексея Михайлова, iOS-разработчика.">
+  <meta property="og:url" content="https://mikhailoval.github.io/stranavetrov/">
+  <meta property="og:image" content="https://mikhailoval.github.io/stranavetrov/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Концепт «Страна Ветров в кармане» и медаль Казбек 5033">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Страна Ветров в кармане · концепт приложения">
+  <meta name="twitter:description" content="Медаль Казбека в телефоне, поездки, программа по дням.">
+  <meta name="twitter:image" content="https://mikhailoval.github.io/stranavetrov/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Oswald:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Medal drawn once, reused with <use href="#medal"/> -->
+<svg class="svg-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="medalSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f4f6"/>
+      <stop offset=".55" stop-color="#aab3bc"/>
+      <stop offset="1" stop-color="#e6eaee"/>
+    </linearGradient>
+    <linearGradient id="medalDisc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef1f4"/>
+      <stop offset="1" stop-color="#b9c2ca"/>
+    </linearGradient>
+    <clipPath id="medalClip"><circle cx="100" cy="118" r="54"/></clipPath>
+    <path id="medalTop" d="M38 118 A62 62 0 0 1 162 118" fill="none"/>
+    <path id="medalBottom" d="M28 118 A72 72 0 0 0 172 118" fill="none"/>
+  </defs>
+  <symbol id="medal" viewBox="0 0 200 250">
+    <!-- ribbon tab and bail -->
+    <path d="M82 0h36v32l-18 9-18-9z" fill="#12a08a"/>
+    <path d="M82 0h36v6H82z" fill="#0e8673"/>
+    <rect x="90" y="32" width="20" height="14" rx="5" fill="url(#medalSilver)" stroke="#8d97a1" stroke-width="1"/>
+    <!-- hanging drops -->
+    <g stroke="#9aa4ae" stroke-width="1.5">
+      <line x1="72" y1="188" x2="72" y2="200"/>
+      <line x1="100" y1="193" x2="100" y2="207"/>
+      <line x1="128" y1="188" x2="128" y2="200"/>
+    </g>
+    <g fill="url(#medalSilver)" stroke="#8d97a1" stroke-width="1">
+      <path d="M72 199 C81 207 81 221 72 232 C63 221 63 207 72 199Z"/>
+      <path d="M100 206 C110 216 110 232 100 245 C90 232 90 216 100 206Z"/>
+      <path d="M128 199 C137 207 137 221 128 232 C119 221 119 207 128 199Z"/>
+    </g>
+    <!-- silver ring -->
+    <circle cx="100" cy="118" r="76" fill="url(#medalSilver)" stroke="#8d97a1" stroke-width="1"/>
+    <text font-family="Montserrat, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#4a5560" letter-spacing="1.2">
+      <textPath href="#medalTop" startOffset="50%" text-anchor="middle">WWW.STRANAVETROV.RU</textPath>
+    </text>
+    <text font-family="Montserrat, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#4a5560" letter-spacing="1.6">
+      <textPath href="#medalBottom" startOffset="50%" text-anchor="middle">MOUNTAINMEDALS</textPath>
+    </text>
+    <!-- teal inner ring and disc -->
+    <circle cx="100" cy="118" r="57" fill="none" stroke="#12a08a" stroke-width="2"/>
+    <circle cx="100" cy="118" r="54" fill="url(#medalDisc)"/>
+    <g clip-path="url(#medalClip)">
+      <path d="M44 128 L74 100 L84 108 L104 80 L122 104 L132 96 L156 128 Z" fill="#7b8792"/>
+      <path d="M104 80 L95 93 L101 90 L105 96 L111 90 Z" fill="#ffffff"/>
+      <path d="M74 100 L69 105 L74 104 L78 103 Z" fill="#ffffff"/>
+    </g>
+    <text x="100" y="148" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="17" font-weight="800" fill="#17304f">КАЗБЕК</text>
+    <text x="100" y="166" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="800" fill="#17304f">5033</text>
+  </symbol>
+  <!-- Tab bar icons, 24x24 line set. Shapes without a fill attribute fill when the tab is active -->
+  <symbol id="i-home" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 10.6 9 5.2l3 3.2 2.5-2.7 5.5 4.9V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z"/>
+    <path d="M10 21v-4.2a2 2 0 0 1 4 0V21" fill="none" style="stroke:var(--tab-cut,currentColor)"/>
+  </g></symbol>
+  <symbol id="i-trips" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/>
+    <path d="M8 3v3.5M16 3v3.5" fill="none"/>
+    <path d="M3.5 9.5h17M10.5 18v-6l4 1.7-4 1.7" fill="none" style="stroke:var(--tab-cut,currentColor)"/>
+  </g></symbol>
+  <symbol id="i-medal" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.5 3h9l-3.3 6.8M7.5 3l3.3 6.8" fill="none"/>
+    <circle cx="12" cy="15" r="5.8"/>
+    <path d="M9.2 17.1l2.1-3.4 1.3 1.8.8-.9 1.4 2.5" fill="none" style="stroke:var(--tab-cut,currentColor)"/>
+  </g></symbol>
+  <symbol id="i-profile" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <circle cx="12" cy="9.8" r="3" fill="none" style="stroke:var(--tab-cut,currentColor)"/>
+    <path d="M6.4 18.3a6.4 6.4 0 0 1 11.2 0" fill="none" style="stroke:var(--tab-cut,currentColor)"/>
+  </g></symbol>
+  <!-- Icons for the features section, 24x24 line set -->
+  <symbol id="i-map" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20Z"/><path d="M9 4v13.5M15 6.5V20"/>
+  </g></symbol>
+  <symbol id="i-watch" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="6" width="12" height="12" rx="3.5"/><path d="M9 6l.6-3h4.8L15 6M9 18l.6 3h4.8L15 18M12 9.5V12l1.6 1.2"/>
+  </g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m12 3.5 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8Z"/>
+  </g></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1.5 1.5 0 0 1 0 2.1l-6.6 6.6a1.5 1.5 0 0 1-2.1 0Z"/><path d="m9.5 15.5 5-5"/><circle cx="9.7" cy="10.7" r=".9"/><circle cx="14.3" cy="15.3" r=".9"/>
+  </g></symbol>
+  <symbol id="i-boot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 3h6v7.5l5.6 2.4A3 3 0 0 1 19.5 15.6V18H4.5V5A2 2 0 0 1 6 3Z"/><path d="M4.5 18v2.5h15V18M12 7H9.5M12 10H9.5"/>
+  </g></symbol>
+  <!-- Trip screen stat icons, 16x16 line set -->
+  <symbol id="i-clock" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="8" cy="8" r="6.2"/><path d="M8 4.6V8l2.3 1.5"/>
+  </g></symbol>
+  <symbol id="i-route" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2.5 13.5c2.5 0 2-4 5-4s2.5-3 5-3"/><path d="M12.5 1.8a1.9 1.9 0 0 0-1.9 1.9c0 1.4 1.9 3 1.9 3s1.9-1.6 1.9-3a1.9 1.9 0 0 0-1.9-1.9Z"/>
+  </g></symbol>
+  <symbol id="i-ascent" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1.5 14 6 6.5l2.4 3.6 1.6-2.2L14.5 14Z"/><path d="M12 7.5V1.8M10 3.8l2-2 2 2"/>
+  </g></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.6-2.5h5.4L16.3 7h2.2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5Z"/><circle cx="12" cy="12.8" r="3.3"/>
+  </g></symbol>
+  <symbol id="i-weather" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.5 3v1.5M3.5 8.5H5M4.9 4.9l1 1M12.1 4.9l-1 1"/><path d="M5.6 11.2a3.5 3.5 0 1 1 6.2-3.3"/>
+    <path d="M8 20h10a3.5 3.5 0 0 0 .4-7 5 5 0 0 0-9.6 1.2A2.9 2.9 0 0 0 8 20Z"/>
+  </g></symbol>
+  <symbol id="s-signal" viewBox="0 0 17 11"><g fill="currentColor">
+    <rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.67" y="5" width="3" height="6" rx="1"/><rect x="9.33" y="2.6" width="3" height="8.4" rx="1"/><rect x="14" y="0" width="3" height="11" rx="1"/>
+  </g></symbol>
+  <symbol id="s-wifi" viewBox="0 0 15 11"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+    <path d="M1.3 4.2a9 9 0 0 1 12.4 0"/><path d="M3.6 6.6a5.6 5.6 0 0 1 7.8 0"/>
+  </g><path fill="currentColor" d="M7.5 10.7 5.5 8.8a2.9 2.9 0 0 1 4 0Z"/></symbol>
+  <symbol id="s-battery" viewBox="0 0 27 12">
+    <rect x=".5" y=".5" width="23" height="11" rx="3.4" fill="none" stroke="currentColor" stroke-opacity=".4"/>
+    <path d="M25 4v4a2 2 0 0 0 0-4Z" fill="currentColor" fill-opacity=".45"/>
+    <rect x="2" y="2" width="16" height="8" rx="2" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-telegram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.6 4.2 3.2 11c-.8.3-.7 1.4.1 1.6l4.3 1.3 1.7 5.3c.2.7 1.1.9 1.6.4l2.4-2.4 4.4 3.3c.6.5 1.5.1 1.7-.6l2.8-13.4c.2-.9-.7-1.6-1.6-1.3Z"/><path d="m7.6 13.9 10-6.2-7.4 7.3"/>
+  </g></symbol>
+  <symbol id="i-share" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 10V1.8M5.3 4.4 8 1.7l2.7 2.7"/><path d="M5.6 6.5H4.2a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h7.6a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1h-1.4"/>
+  </g></symbol>
+</svg>
+
+<!-- 1. Top bar -->
+<header class="topbar">
+  <div class="wrap">
+    <div class="row">
+      <span class="tag">Концепт</span>
+      <p class="topbar__title">Концепт приложения для «Страны Ветров» <span>· Алексей Михайлов</span></p>
+    </div>
+    <a class="btn btn--orange btn--small" href="https://t.me/mikhailov_al" target="_blank" rel="noopener"><svg class="tg-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.6 18.7 19.86c-.24 1.08-.88 1.35-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.49.49-1 .49l.36-5.03 9.15-8.27c.4-.36-.09-.55-.62-.2L6.17 13.46 1.3 11.94c-1.06-.33-1.08-1.06.22-1.57L20.55 3.03c.88-.33 1.65.2 1.39 1.57z"/></svg>Написать в Telegram</a>
+  </div>
+</header>
+
+<!-- 2. Hero -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="spinlogo" aria-hidden="true"><div class="spinlogo__coin"><img src="img/club-logo.svg" alt="" style="transform:translateZ(-6.3px)"><img src="img/club-logo.svg" alt="" style="transform:translateZ(-5.6px)"><img src="img/club-logo.svg" alt="" style="transform:translateZ(-4.9px)"><img src="img/club-logo.svg" alt="" style="transform:translateZ(-4.2px)"><img src="img/club-logo.svg" alt="" style="transform:translateZ(-3.5px)"><img src="img/club-logo.svg" alt="" style="transform:translateZ(-2.8px)"><img src="img/club-logo.svg" alt="" style="transform:translateZ(-2.1px)"><img src="img/club-logo.svg" alt="" style="transform:translateZ(-1.4px)"><img src="img/club-logo.svg" alt="" style="transform:translateZ(-0.7px)"><img class="spinlogo__face" src="img/club-logo.svg" alt=""></div></div>
+      <p class="hero__kicker">Концепт приложения</p>
+      <h1>Страна Ветров <em>в кармане</em></h1>
+      <div class="hero__lead">
+        <p>Привет, я Алексей. Этим летом поднимался с вами на Казбек по южному маршруту, на вершине был 4 июля.</p>
+        <p>Смотрю на вашу медаль и думаю: классно было бы иметь её и в телефоне. А потом идея выросла в целое приложение.</p>
+      </div>
+      <div class="hero__actions">
+        <a class="btn btn--orange" href="#screens">Посмотреть экраны</a>
+        <a class="btn btn--ghost" href="https://t.me/mikhailov_al" target="_blank" rel="noopener"><svg class="tg-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.6 18.7 19.86c-.24 1.08-.88 1.35-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.49.49-1 .49l.36-5.03 9.15-8.27c.4-.36-.09-.55-.62-.2L6.17 13.46 1.3 11.94c-1.06-.33-1.08-1.06.22-1.57L20.55 3.03c.88-.33 1.65.2 1.39 1.57z"/></svg>Написать в Telegram</a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="phone">
+        <div class="phone__island"></div>
+        <div class="phone__screen">
+          <div class="status"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+          <span class="concept-badge">Концепт</span>
+          <div class="app">
+            <div class="app__head">
+              <div>
+                <p class="app__title">Мои медали</p>
+                <p class="app__sub">1 вершина с клубом</p>
+              </div>
+            </div>
+            <div class="medal-stage">
+              <svg role="img" aria-label="Медаль Казбек 5033"><use href="#medal"/></svg>
+              <h4>Казбек, 5033 м</h4>
+              <small>4 июля 2026 · южный маршрут</small>
+              <div class="medal-actions"><span>Сертификат</span><span class="primary"><svg aria-hidden="true"><use href="#i-share"/></svg>Поделиться</span></div>
+            </div>
+            <div class="collect">
+              <p class="app__label">Коллекции клуба</p>
+              <div class="collect__row"><span>Казбек с двух сторон</span><b>1/2</b><div class="bar"><i style="width:50%"></i></div></div>
+              <div class="collect__row"><span>Эльбрус с двух сторон</span><b>0/2</b><div class="bar"><i style="width:0"></i></div></div>
+              <div class="collect__row"><span>Пятитысячники клуба</span><b>1/6</b><div class="bar"><i style="width:17%"></i></div></div>
+            </div>
+          </div>
+          <div class="tabbar">
+            <span><svg class="tab-icon" aria-hidden="true"><use href="#i-home"/></svg>Главная</span>
+            <span><svg class="tab-icon" aria-hidden="true"><use href="#i-trips"/></svg>Поездки</span>
+            <span class="on"><svg class="tab-icon" aria-hidden="true"><use href="#i-medal"/></svg>Медали</span>
+            <span><svg class="tab-icon" aria-hidden="true"><use href="#i-profile"/></svg>Профиль</span>
+          </div>
+        </div>
+      </div>
+      <figure class="hero__photo">
+        <img src="img/medal.jpg" alt="Медаль клуба «Страна Ветров» за Казбек 5033" width="820" height="920">
+        <figcaption>Моя медаль, Казбек 5033</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Story -->
+<section class="section section--light">
+  <div class="wrap story">
+    <div class="story__photos">
+      <figure>
+        <img src="img/medal.jpg" alt="Медаль за Казбек 5033" width="820" height="920" loading="lazy">
+        <figcaption>Медаль, Казбек 5033</figcaption>
+      </figure>
+      <figure>
+        <img src="img/certificate.jpg" alt="Сертификат о восхождении на Казбек" width="1090" height="1440" loading="lazy">
+        <figcaption>Сертификат, 4 июля</figcaption>
+      </figure>
+    </div>
+    <div class="story__text">
+      <p class="section__kicker">С чего началось</p>
+      <h2>Медаль висит дома, а телефон всегда со мной</h2>
+      <p>Медаль с Казбека висит у меня дома.</p>
+      <p>В приложении она лежала бы рядом с сертификатом, и ей можно было бы поделиться в сторис или в соцсетях. А под ней видно, какие вершины клуба ещё впереди.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Reasons: facts from the club site -->
+<section class="section">
+  <div class="wrap">
+    <p class="section__kicker">Зачем</p>
+    <h2>У вас уже есть всё для приложения</h2>
+    <p class="section__intro">Вы здорово ведёте соцсети: YouTube, подкаст, Telegram, Instagram, VK. Своего приложения у клуба пока нет, а это последняя площадка, где вас ещё нет. Всё, что ниже, уже есть на вашем сайте. Приложение переносит это в телефон.</p>
+    <div class="reasons reasons--facts">
+      <article class="reason reason--featured">
+        <span class="reason__num">★</span>
+        <h3>Медаль зовёт за следующей</h3>
+        <p>В каталоге уже есть маршруты, которые просятся в коллекцию: Казбек с юга и с севера, Эльбрус с юга и с севера. Пятитысячников в каталоге шесть: Казбек, Эльбрус, Арарат, Демавенд, Килиманджаро и Орисаба. В приложении видно, сколько уже закрыто и какая медаль следующая.</p>
+        <div class="src-row"><a class="src" href="https://stranavetrov.ru/all-travel/" target="_blank" rel="noopener"><span class="src__mark"><img src="img/club-logo.svg" alt="" width="68" height="100"></span><span class="src__text"><b>stranavetrov.ru</b>/all-travel</span></a></div>
+      </article>
+      <article class="reason">
+        <span class="reason__num">01</span>
+        <h3>Медаль и сертификат</h3>
+        <p>В стоимость Казбека входят «именной сертификат о восхождении и памятная фирменная медаль». После вершины они появятся в профиле приложения.</p>
+        <div class="src-row"><a class="src" href="https://stranavetrov.ru/all-travel/kazbek/voskhozhdenie_na_kazbek_s_yuga_gruziya/" target="_blank" rel="noopener"><span class="src__mark"><img src="img/club-logo.svg" alt="" width="68" height="100"></span><span class="src__text"><b>stranavetrov.ru</b>/all-travel/kazbek/…</span></a></div>
+      </article>
+      <article class="reason">
+        <span class="reason__num">02</span>
+        <h3>Старт продаж 2027</h3>
+        <p>На главной: «Первые 5 мест в каждой группе по промо-цене!», аванс 10 000 ₽ и рассрочка без %. Приложение пришлёт push в день старта, бронь займёт пару касаний.</p>
+        <div class="src-row"><a class="src" href="https://stranavetrov.ru/" target="_blank" rel="noopener"><span class="src__mark"><img src="img/club-logo.svg" alt="" width="68" height="100"></span><span class="src__text"><b>stranavetrov.ru</b></span></a></div>
+      </article>
+      <article class="reason">
+        <span class="reason__num">03</span>
+        <h3>Подкаст и фильмы</h3>
+        <p>У подкаста «Горы и люди» уже 5-й сезон, ещё есть 13 фильмов и блог. Всё это можно собрать в одну ленту. Туда же можно отправлять избранные новости из Telegram-канала.</p>
+        <div class="src-row"><a class="src" href="https://stranavetrov.ru/podcast_mount_people/" target="_blank" rel="noopener"><span class="src__mark"><img src="img/club-logo.svg" alt="" width="68" height="100"></span><span class="src__text"><b>stranavetrov.ru</b>/podcast_mount_people</span></a><a class="src" href="https://stranavetrov.ru/our_films/" target="_blank" rel="noopener"><span class="src__mark"><img src="img/club-logo.svg" alt="" width="68" height="100"></span><span class="src__text"><b>stranavetrov.ru</b>/our_films</span></a><a class="src" href="https://t.me/stranavetrov" target="_blank" rel="noopener"><span class="src__mark src__mark--tg"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.6 18.7 19.86c-.24 1.08-.88 1.35-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.49.49-1 .49l.36-5.03 9.15-8.27c.4-.36-.09-.55-.62-.2L6.17 13.46 1.3 11.94c-1.06-.33-1.08-1.06.22-1.57L20.55 3.03c.88-.33 1.65.2 1.39 1.57z"/></svg></span><span class="src__text"><b>t.me</b>/stranavetrov</span></a></div>
+      </article>
+      <article class="reason">
+        <span class="reason__num">04</span>
+        <h3>Скидки постоянным</h3>
+        <p>После 2 походов скидка 3%, за каждый следующий +1%, всего до 10%. Профиль покажет, сколько у человека походов и какая у него скидка.</p>
+        <div class="src-row"><a class="src" href="https://stranavetrov.ru/sales/" target="_blank" rel="noopener"><span class="src__mark"><img src="img/club-logo.svg" alt="" width="68" height="100"></span><span class="src__text"><b>stranavetrov.ru</b>/sales</span></a></div>
+      </article>
+      <article class="reason">
+        <span class="reason__num">05</span>
+        <h3>Прокат</h3>
+        <p>В прокате больше 160 пар обуви Zamberlan. Взятое снаряжение будет списком в карточке поездки, с напоминанием, когда сдавать.</p>
+        <div class="src-row"><a class="src" href="https://stranavetrov.ru/rental/" target="_blank" rel="noopener"><span class="src__mark"><img src="img/club-logo.svg" alt="" width="68" height="100"></span><span class="src__text"><b>stranavetrov.ru</b>/rental</span></a></div>
+      </article>
+      <article class="reason">
+        <span class="reason__num">06</span>
+        <h3>Личный кабинет</h3>
+        <p>На сайте есть личный кабинет с избранным, из него можно сразу перейти к оплате. В телефоне будет тот же кабинет.</p>
+        <div class="src-row"><a class="src" href="https://stranavetrov.ru/booking-and-payment/" target="_blank" rel="noopener"><span class="src__mark"><img src="img/club-logo.svg" alt="" width="68" height="100"></span><span class="src__text"><b>stranavetrov.ru</b>/booking-and-payment</span></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Screens -->
+<section class="section section--navy" id="screens">
+  <div class="wrap">
+    <p class="section__kicker">Прототип</p>
+    <h2>Шесть экранов</h2>
+    <p class="section__intro">Нарисовал их в цветах клуба. Это макеты, чтобы показать идею. Рабочего приложения пока нет.</p>
+
+    <div class="screens">
+
+      <!-- a) Medals -->
+      <div class="screen">
+        <div class="phone">
+          <div class="phone__island"></div>
+          <div class="phone__screen">
+            <div class="status"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+            <span class="concept-badge">Концепт</span>
+            <div class="app">
+              <div class="app__head">
+                <div>
+                  <p class="app__title">Мои медали</p>
+                  <p class="app__sub">1 вершина с клубом</p>
+                </div>
+              </div>
+              <div class="medal-stage">
+                <svg role="img" aria-label="Медаль Казбек 5033"><use href="#medal"/></svg>
+                <h4>Казбек, 5033 м</h4>
+                <small>4 июля 2026 · южный маршрут</small>
+                <div class="medal-actions"><span>Сертификат</span><span class="primary"><svg aria-hidden="true"><use href="#i-share"/></svg>Поделиться</span></div>
+              </div>
+              <div class="collect">
+                <p class="app__label">Коллекции клуба</p>
+                <div class="collect__row"><span>Казбек с двух сторон</span><b>1/2</b><div class="bar"><i style="width:50%"></i></div></div>
+                <div class="collect__row"><span>Эльбрус с двух сторон</span><b>0/2</b><div class="bar"><i style="width:0"></i></div></div>
+                <div class="collect__row"><span>Пятитысячники клуба</span><b>1/6</b><div class="bar"><i style="width:17%"></i></div></div>
+              </div>
+            </div>
+            <div class="tabbar">
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-home"/></svg>Главная</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-trips"/></svg>Поездки</span>
+              <span class="on"><svg class="tab-icon" aria-hidden="true"><use href="#i-medal"/></svg>Медали</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-profile"/></svg>Профиль</span>
+            </div>
+          </div>
+        </div>
+        <div class="screen__caption">
+          <h3>Мои медали</h3>
+          <p>Медаль Казбека в телефоне, под ней коллекции маршрутов клуба.</p>
+        </div>
+      </div>
+
+      <!-- b) Home -->
+      <div class="screen">
+        <div class="phone">
+          <div class="phone__island"></div>
+          <div class="phone__screen">
+            <div class="status"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+            <span class="concept-badge">Концепт</span>
+            <div class="app">
+              <div class="app__head">
+                <div class="row">
+                  <span class="app-logo"><img src="img/club-logo.svg" alt="Логотип клуба" width="68" height="100"></span>
+                  <div>
+                    <p class="app__title">Привет, Алексей</p>
+                    <p class="app__sub">Страна Ветров</p>
+                  </div>
+                </div>
+              </div>
+              <div class="tile tile--orange">
+                <h4>Старт продаж сезона 2027</h4>
+                <small>Первые 5 мест в группе по промо-цене · аванс 10 000 ₽</small>
+              </div>
+              <div class="photo-tile">
+                <h4>Эльбрус «Стандарт»</h4>
+                <small>76 400 ₽ вместо 89 900 ₽</small>
+              </div>
+              <div class="grid2">
+                <div class="tile">
+                  <span class="pill pill--orange">Подкаст</span>
+                  <h4 class="tile__gap">Подкаст «Горы и люди»</h4>
+                  <small>5 сезон</small>
+                </div>
+                <div class="tile">
+                  <span class="pill pill--teal">Подготовка</span>
+                  <h4 class="tile__gap">Гайд: 8 недель</h4>
+                  <small>Неделя 3 из 8</small>
+                </div>
+              </div>
+            </div>
+            <div class="tabbar">
+              <span class="on"><svg class="tab-icon" aria-hidden="true"><use href="#i-home"/></svg>Главная</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-trips"/></svg>Поездки</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-medal"/></svg>Медали</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-profile"/></svg>Профиль</span>
+            </div>
+          </div>
+        </div>
+        <div class="screen__caption">
+          <h3>Главная</h3>
+          <p>Старт продаж, туры со скидкой, подкаст и гайд.</p>
+        </div>
+      </div>
+
+      <!-- c) Calendar -->
+      <div class="screen">
+        <div class="phone">
+          <div class="phone__island"></div>
+          <div class="phone__screen">
+            <div class="status"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+            <span class="concept-badge">Концепт</span>
+            <div class="app">
+              <div class="app__head">
+                <div>
+                  <p class="app__title">Календарь поездок</p>
+                  <p class="app__sub">Даты для примера</p>
+                </div>
+              </div>
+              <div class="months"><span>Июн</span><span class="on">Июл</span><span>Авг</span></div>
+              <div class="row"><span class="pill pill--orange">Все</span><span class="pill">Кавказ</span><span class="pill">Пятитысячники</span></div>
+              <div class="trip">
+                <div class="trip__date"><b>05</b><small>июл</small></div>
+                <div><h4>Казбек, южный маршрут</h4><small>8 дней · 5033 м</small></div>
+                <span class="seats">осталось<br>3 места</span>
+              </div>
+              <div class="trip">
+                <div class="trip__date"><b>12</b><small>июл</small></div>
+                <div><h4>Эльбрус с юга</h4><small>5642 м</small></div>
+                <span class="seats">осталось<br>5 мест</span>
+              </div>
+              <div class="trip">
+                <div class="trip__date"><b>19</b><small>июл</small></div>
+                <div><h4>Эльбрус и Казбек</h4><small>две вершины за поездку</small></div>
+                <span class="seats">осталось<br>2 места</span>
+              </div>
+              <div class="trip">
+                <div class="trip__date"><b>26</b><small>июл</small></div>
+                <div><h4>Демавенд</h4><small>5610 м</small></div>
+                <span class="seats">осталось<br>6 мест</span>
+              </div>
+            </div>
+            <div class="tabbar">
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-home"/></svg>Главная</span>
+              <span class="on"><svg class="tab-icon" aria-hidden="true"><use href="#i-trips"/></svg>Поездки</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-medal"/></svg>Медали</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-profile"/></svg>Профиль</span>
+            </div>
+          </div>
+        </div>
+        <div class="screen__caption">
+          <h3>Календарь поездок</h3>
+          <p>Даты по месяцам и сколько осталось мест.</p>
+        </div>
+      </div>
+
+      <!-- d) My trip, styled after the club's program PDF -->
+      <div class="screen">
+        <div class="phone">
+          <div class="phone__island"></div>
+          <div class="phone__screen phone__screen--trip">
+            <div class="status status--light"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+            <span class="concept-badge">Концепт</span>
+            <div class="app">
+              <div class="ptrip-hero">
+                <p class="ptrip-hero__title">Казбек</p>
+                <span class="ptrip-hero__pill">С юга (Грузия)</span>
+              </div>
+              <div class="pinfo"><span>8 дней</span><span>Сложность 3 из 5</span></div>
+              <div class="pdays">
+                <div class="pday pday--today">
+                  <div class="pday__head"><h5>День <b>3</b> · 1 июля</h5><span class="ptag">Акклиматизация</span></div>
+                  <p class="pday__sub">Подъём на Метеостанцию, 3670 м</p>
+                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>3–4 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>4 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑600 м</span></p>
+                </div>
+                <div class="pday">
+                  <div class="pday__head"><h5>День <b>4</b> · 2 июля</h5><span class="ptag">Акклиматизация</span></div>
+                  <p class="pday__sub">Выход на 4200 м, занятия на снегу и льду</p>
+                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>5–6 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>3,5 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑500 м</span></p>
+                </div>
+                <div class="pday">
+                  <div class="pday__head"><h5>День <b>5</b> · 3 июля</h5></div>
+                  <p class="pday__sub">Переход в штурмовой лагерь, 3800 м</p>
+                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>2–3 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>2 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑150 м</span></p>
+                </div>
+                <div class="pday pday--summit">
+                  <div class="pday__head"><h5>День <b>6</b> · 4 июля</h5><span class="ptag ptag--orange">Штурм · выход 04:00</span></div>
+                  <p class="pday__sub">Штурм вершины, спуск в лагерь</p>
+                  <p class="pday__stats"><span><svg aria-hidden="true"><use href="#i-clock"/></svg>6–8 ч</span><span><svg aria-hidden="true"><use href="#i-route"/></svg>16 км</span><span><svg aria-hidden="true"><use href="#i-ascent"/></svg>↑1250 м</span></p>
+                  <span class="pchip">Прогноз Meteoblue на вершину</span>
+                </div>
+              </div>
+              <div class="prent">
+                <h5>Мой прокат</h5>
+                <p class="prent__items"><span>✓ Ботинки Zamberlan, 43</span><span>✓ Кошки</span><span>✓ Ледоруб</span></p>
+                <small>Сдать в офисе в Пятигорске</small>
+              </div>
+            </div>
+            <div class="tabbar">
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-home"/></svg>Главная</span>
+              <span class="on"><svg class="tab-icon" aria-hidden="true"><use href="#i-trips"/></svg>Поездки</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-medal"/></svg>Медали</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-profile"/></svg>Профиль</span>
+            </div>
+          </div>
+        </div>
+        <div class="screen__caption">
+          <h3>Моя поездка</h3>
+          <p>Программа по дням, как в PDF клуба, и мой прокат.</p>
+        </div>
+      </div>
+
+      <!-- e) Profile -->
+      <div class="screen">
+        <div class="phone">
+          <div class="phone__island"></div>
+          <div class="phone__screen">
+            <div class="status"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+            <span class="concept-badge">Концепт</span>
+            <div class="app">
+              <div class="app__head">
+                <div>
+                  <p class="app__title">Профиль восходителя</p>
+                  <p class="app__sub">Алексей Михайлов</p>
+                </div>
+              </div>
+              <div class="tile tile--navy">
+                <div class="level">
+                  <div class="level__ring"><span>2</span></div>
+                  <div>
+                    <h4>Уровень 2 · Восходитель</h4>
+                    <small>1 вершина с клубом · 5033 м</small>
+                  </div>
+                </div>
+              </div>
+              <p class="app__label">Ачивки</p>
+              <div class="badges">
+                <div class="badge"><b>🏔️</b><small>Первый пятитысячник</small></div>
+                <div class="badge"><b>🏅</b><small>Медаль Казбека</small></div>
+                <div class="badge"><b>🐦</b><small>Ранняя пташка</small></div>
+                <div class="badge"><b>👥</b><small>В группе с 2026</small></div>
+                <div class="badge locked"><b>🧗</b><small>НП-1</small></div>
+                <div class="badge locked"><b>⛰️</b><small>Эльбрус</small></div>
+                <div class="badge locked"><b>🥾</b><small>Второй поход</small></div>
+                <div class="badge"><b>🏕️</b><small>Семь дней в горах</small></div>
+              </div>
+              <div class="tile">
+                <h4>Скидка постоянного клиента</h4>
+                <small>1 поход из 2: после второго скидка 3%</small>
+              </div>
+            </div>
+            <div class="tabbar">
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-home"/></svg>Главная</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-trips"/></svg>Поездки</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-medal"/></svg>Медали</span>
+              <span class="on"><svg class="tab-icon" aria-hidden="true"><use href="#i-profile"/></svg>Профиль</span>
+            </div>
+          </div>
+        </div>
+        <div class="screen__caption">
+          <h3>Профиль восходителя</h3>
+          <p>Уровень, ачивки и скидка постоянного клиента.</p>
+        </div>
+      </div>
+
+      <!-- f) Training and content -->
+      <div class="screen">
+        <div class="phone">
+          <div class="phone__island"></div>
+          <div class="phone__screen">
+            <div class="status"><span class="status__time">9:41</span><span class="status__icons"><svg class="si si--signal" aria-hidden="true"><use href="#s-signal"/></svg><svg class="si si--wifi" aria-hidden="true"><use href="#s-wifi"/></svg><svg class="si si--battery" aria-hidden="true"><use href="#s-battery"/></svg></span></div>
+            <span class="concept-badge">Концепт</span>
+            <div class="app">
+              <div class="app__head">
+                <div>
+                  <p class="app__title">Подготовка</p>
+                  <p class="app__sub">Гайд, подкаст и фильмы клуба</p>
+                </div>
+              </div>
+              <div class="tile">
+                <h4>Гайд подготовки: неделя 3 из 8</h4>
+                <small>Сегодня: кардио и подъёмы с рюкзаком</small>
+                <div class="week"><i class="done"></i><i class="done"></i><i class="now"></i><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="tile">
+                <div class="media">
+                  <div class="media__cover">🎧</div>
+                  <div>
+                    <h4>Подкаст «Горы и люди»</h4>
+                    <small>Новый выпуск · слушать</small>
+                  </div>
+                </div>
+              </div>
+              <div class="tile">
+                <div class="media">
+                  <div class="media__cover media__cover--film">🎬</div>
+                  <div>
+                    <h4>Фильмы клуба</h4>
+                    <small>Смотреть перед поездкой</small>
+                  </div>
+                </div>
+              </div>
+              <div class="tile tile--orange">
+                <h4>Прокат: собрать список к Эльбрусу</h4>
+                <small>Отметить, что есть своё, остальное взять в прокат</small>
+              </div>
+            </div>
+            <div class="tabbar">
+              <span class="on"><svg class="tab-icon" aria-hidden="true"><use href="#i-home"/></svg>Главная</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-trips"/></svg>Поездки</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-medal"/></svg>Медали</span>
+              <span><svg class="tab-icon" aria-hidden="true"><use href="#i-profile"/></svg>Профиль</span>
+            </div>
+          </div>
+        </div>
+        <div class="screen__caption">
+          <h3>Подготовка и контент</h3>
+          <p>Гайд на 8 недель, подкаст, фильмы и прокат.</p>
+        </div>
+      </div>
+
+    </div>
+    <p class="screens__hint">Листайте вбок →</p>
+  </div>
+</section>
+
+<!-- 6. Later -->
+<section class="section section--orange">
+  <div class="wrap">
+    <p class="section__kicker">Идеи</p>
+    <h2>Какие удобные фичи можно сделать</h2>
+    <ul class="later">
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-map"/></svg>Программа по дням без интернета</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-watch"/></svg>Apple Watch и Live Activity в день восхождения</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-star"/></svg>Отзыв сразу после спуска</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-tag"/></svg>Скидки и промокоды партнёров в одном месте</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-camera"/></svg>Фото группы от гида</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-weather"/></svg>Прогноз погоды на маршруте от Meteoblue</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-boot"/></svg>Прокат: что взял и когда сдать</li>
+      <li><svg class="later__icon" aria-hidden="true"><use href="#i-telegram"/></svg>Избранные новости из Telegram-канала клуба</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6b. Mountains -->
+<section class="section section--navy mountains">
+  <div class="wrap">
+    <div class="mountains__top">
+      <figure class="mountains__photo mountains__photo--camp">
+        <img src="img/kazbek-camp-morning.jpg" alt="Утро в лагере: Казбек над палатками «Страны Ветров»" width="720" height="1280" loading="lazy">
+        <figcaption>Утро в лагере под Казбеком. Фото из личного архива</figcaption>
+      </figure>
+      <div class="story__text">
+        <p class="section__kicker">Горы</p>
+        <h2>Я влюблён в горы</h2>
+        <p>Горы для меня главное увлечение. Арарат в 2024-м, Килиманджаро в 2025-м, Казбек с вами этим летом: южный маршрут, вершина 4 июля. Вели нас гиды Максим Клиндухов и Алексей Трусов.</p>
+      </div>
+    </div>
+    <ul class="summits summits--cards">
+      <li class="summit summit--card summit--club">
+        <img class="summit__photo" src="img/kazbek-trail.jpg" alt="Алексей на тропе к Казбеку, фото из поста «Страны Ветров»" width="960" height="1320" loading="lazy">
+        <b>Казбек</b>
+        <span class="summit__height">5033 м</span>
+        <small>со «Страной Ветров», 2026</small>
+        <a class="link summit__link" href="https://www.instagram.com/p/Dafx6WijAnQ/?img_index=3" target="_blank" rel="noopener">Пост «Страны Ветров» →</a>
+      </li>
+      <li class="summit summit--card">
+        <img class="summit__photo" src="img/ararat-summit.jpg" alt="Алексей с тремя спутниками на заснеженной вершине Арарата" width="950" height="1340" loading="lazy">
+        <b>Арарат</b>
+        <span class="summit__height">5137 м</span>
+        <small>август 2024</small>
+        <a class="link summit__link" href="https://www.instagram.com/p/C-puG92sgMS/?img_index=2" target="_blank" rel="noopener">Пост в Instagram →</a>
+      </li>
+      <li class="summit summit--card">
+        <img class="summit__photo" src="img/kilimanjaro-summit.jpg" alt="Алексей у таблички на пике Ухуру, вершине Килиманджаро" width="995" height="1380" loading="lazy">
+        <b>Килиманджаро</b>
+        <span class="summit__height">5895 м</span>
+        <small>сентябрь 2025, высшая точка Африки</small>
+        <a class="link summit__link" href="https://www.instagram.com/p/DOMlpK2CEIG/?img_index=1" target="_blank" rel="noopener">Пост в Instagram →</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7. About and how we can work -->
+<section class="section section--light">
+  <div class="wrap duo">
+    <div class="card card--white">
+      <p class="section__kicker">Кто я</p>
+      <h2>Алексей Михайлов</h2>
+      <ul class="stats">
+        <li><b>10+</b><small>лет в iOS</small></li>
+        <li><b>топ-7</b><small>App Store, «Спорт»</small></li>
+        <li><b>99,9%</b><small>сессий без сбоев</small></li>
+      </ul>
+      <p>Больше 10 лет делаю iOS-приложения. Начинал с собственной студии, которую открыл ещё в университете: наше приложение для спидкуберов в день запуска попало в топ-7 App Store в категории «Спорт».</p>
+      <p>Последние 4,5 года был iOS-лидом в финтехе. Довёл приложение с первой версии до App Store, четыре года выпускал релиз каждую неделю, 99,9% сессий без сбоев.</p>
+      <p>Умею выпускать приложения и знаю, как устроен App Store. И люблю то, что делаю.</p>
+      <p class="card__link"><a class="link" href="https://mikhailoval.github.io/portfolio/" target="_blank" rel="noopener">Портфолио →</a><a class="link" href="https://www.linkedin.com/in/mikhailoval/" target="_blank" rel="noopener">LinkedIn →</a></p>
+    </div>
+    <div class="card card--orange">
+      <p class="kicker-white">Формат</p>
+      <h2>Как можем работать</h2>
+      <p>Смотрю ваш ютуб и слежу, куда движется клуб. В это мне интересно вложить своё время.</p>
+      <p>Формат обсудим лично. Бартер тоже будет интересно 🙂</p>
+      <p>Начать можно с концепта.</p>
+      <a class="btn" href="https://t.me/mikhailov_al" target="_blank" rel="noopener"><svg class="tg-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.6 18.7 19.86c-.24 1.08-.88 1.35-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.49.49-1 .49l.36-5.03 9.15-8.27c.4-.36-.09-.55-.62-.2L6.17 13.46 1.3 11.94c-1.06-.33-1.08-1.06.22-1.57L20.55 3.03c.88-.33 1.65.2 1.39 1.57z"/></svg>Написать в Telegram</a>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Footer -->
+<footer class="footer">
+  <div class="wrap">
+    <p>Концепт, не официальное приложение «Страны Ветров». Логотип и медаль принадлежат клубу.</p>
+    <p class="footer__copy">© 2026 Алексей Михайлов</p>
+  </div>
+</footer>
+
+</body>
+</html>

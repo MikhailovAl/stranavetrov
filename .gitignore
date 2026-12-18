@@ -1,0 +1,6 @@
+# sources and work files stay local
+img/*-original.jpg
+og-source.html
+demo-medal-spin.html
+.render-probe-*
+.DS_Store
